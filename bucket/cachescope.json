@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "description": "Offline prompt cache analyzer, root-cause waste debugger, and 5m vs 1h TTL ROI simulator for Claude Code, Pi, and Codex CLI",
+  "homepage": "https://github.com/TranHoaiPhu/cachescope",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/TranHoaiPhu/cachescope/releases/download/v0.2.0/cachescope-windows-x86_64.zip",
+      "hash": "12d31feb326ca098107d05780eb99a662e6843b4742db9dc6e5b3cb2abeed5ee"
+    }
+  },
+  "bin": "cachescope.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/TranHoaiPhu/cachescope/releases/download/v$version/cachescope-windows-x86_64.zip"
+      }
+    }
+  }
+}
